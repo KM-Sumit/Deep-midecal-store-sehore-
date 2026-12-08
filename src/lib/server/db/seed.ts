@@ -25,8 +25,9 @@ const adminEmail = ADMIN_EMAIL;
 const adminPassword = ADMIN_PASSWORD;
 
 async function seed() {
-	// Render's external Postgres endpoint requires TLS for laptop connections.
-	const client = postgres(databaseUrl, { ssl: 'require' });
+	// Hosted providers (Render, Neon, etc.) require TLS; local Docker Postgres does not.
+	const isLocalHost = /^(localhost|127\.0\.0\.1|::1|postgres)$/i.test(new URL(databaseUrl).hostname);
+	const client = postgres(databaseUrl, { ssl: isLocalHost ? false : 'require' });
 	const db = drizzle(client, { schema });
 
 	console.log('🌱 Seeding database...');
