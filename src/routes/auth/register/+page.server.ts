@@ -12,11 +12,12 @@ function safeReturnPath(url: URL) {
 	const value = url.searchParams.get('redirect');
 	if (!value || !value.startsWith('/') || value.startsWith('//')) return null;
 	const target = new URL(value, url.origin);
-	return target.origin === url.origin ? `${target.pathname}${target.search}${target.hash}` : null;
+	if (target.origin !== url.origin || /^\/customer\/dashboard\/?$/.test(target.pathname)) return null;
+	return `${target.pathname}${target.search}${target.hash}`;
 }
 
 export const load: PageServerLoad = async ({ locals }) => {
-	if (locals.user) redirect(302, '/customer/dashboard');
+	if (locals.user) redirect(302, '/');
 	return {};
 };
 
@@ -81,6 +82,6 @@ export const actions: Actions = {
 			expires: expiresAt
 		});
 
-		redirect(302, safeReturnPath(url) ?? '/customer/dashboard');
+		redirect(302, safeReturnPath(url) ?? '/');
 	},
 };
