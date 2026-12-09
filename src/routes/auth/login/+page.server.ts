@@ -41,7 +41,7 @@ export const load: PageServerLoad = async ({ locals, url }) => {
 		} else if (role === 'DOCTOR') {
 			redirect(302, '/doctor/dashboard');
 		} else {
-			redirect(302, '/customer/dashboard');
+			redirect(302, '/');
 		}
 	}
 	return {};
@@ -128,7 +128,7 @@ export const actions: Actions = {
 		} else {
 			const returnPath = safeReturnPath(url);
 			if (returnPath) redirect(302, returnPath);
-			redirect(302, '/customer/dashboard');
+			redirect(302, '/');
 		}
 		} catch (cause) {
 			if (isRedirect(cause)) throw cause;

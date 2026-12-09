@@ -6,7 +6,7 @@
 	let { data, children }: {  data: LayoutData; children: import("svelte").Snippet  } = $props();
 
 	const navItems = [
-		{ href: '/customer/dashboard', icon: User, label: 'Dashboard', mobileLabel: 'Home' },
+		{ href: '/', icon: User, label: 'Home', mobileLabel: 'Home' },
 		{ href: '/customer/orders', icon: Package, label: 'My Orders', mobileLabel: 'Orders' },
 		{ href: '/customer/prescriptions', icon: FileText, label: 'My Slips', mobileLabel: 'Slips' },
 		{ href: '/customer/addresses', icon: MapPin, label: 'My Addresses', mobileLabel: 'Address', mobile: false },
