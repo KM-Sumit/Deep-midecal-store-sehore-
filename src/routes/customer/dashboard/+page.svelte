@@ -18,30 +18,30 @@
 	<title>Dashboard – Deep Medical Store Sehore</title>
 </svelte:head>
 
-<div class="p-6 max-w-5xl mx-auto">
+<div class="px-5 py-8 sm:p-6 max-w-5xl mx-auto">
 	<div class="mb-6">
-		<h1 class="text-2xl font-bold text-gray-800">Hello, {data.user?.fullName?.split(' ')[0]} 👋</h1>
-		<p class="text-gray-500 text-sm mt-1">Welcome to your pharmacy dashboard</p>
+		<h1 class="text-3xl font-bold text-slate-800">Hello, {data.user?.fullName?.split(' ')[0]} 👋</h1>
+		<p class="text-slate-500 text-base mt-2">Welcome to your pharmacy dashboard</p>
 	</div>
 
 	<!-- Stats Cards -->
-	<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
-		<div class="bg-gradient-to-br from-purple-600 to-indigo-600 rounded-2xl p-5 text-white">
-			<Wallet size={24} class="mb-2 opacity-80" />
-			<div class="text-3xl font-bold">{data.wallet?.balanceCoins ?? 0}</div>
-			<div class="text-purple-100 text-sm">Reward Coins</div>
-			<div class="text-xs text-purple-200 mt-1">≈ ₹{((data.wallet?.balanceCoins ?? 0) * 0.1).toFixed(2)} value</div>
+	<div class="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-8">
+		<div class="bg-gradient-to-br from-teal-600 to-cyan-700 rounded-3xl p-6 sm:p-5 text-white shadow-sm min-h-52">
+			<Wallet size={28} class="mb-4 opacity-90" />
+			<div class="text-4xl font-bold">{data.wallet?.balanceCoins ?? 0}</div>
+			<div class="text-teal-50 text-base">Reward Coins</div>
+			<div class="text-sm text-teal-100 mt-2">≈ ₹{((data.wallet?.balanceCoins ?? 0) * 0.1).toFixed(2)} value</div>
 		</div>
-		<div class="bg-white rounded-2xl border border-gray-100 p-5">
-			<Package size={24} class="text-blue-500 mb-2" />
-			<div class="text-3xl font-bold text-gray-800">{data.recentOrders.length}</div>
-			<div class="text-gray-500 text-sm">Recent Orders</div>
-			<a href="/customer/orders" class="text-xs text-purple-600 mt-1 inline-block hover:text-purple-700">View all →</a>
+		<div class="bg-white rounded-3xl border border-slate-100 p-6 sm:p-5 min-h-52 shadow-sm">
+			<Package size={24} class="text-cyan-600 mb-4" />
+			<div class="text-4xl font-bold text-slate-800">{data.recentOrders.length}</div>
+			<div class="text-slate-500 text-base">Recent Orders</div>
+			<a href="/customer/orders" class="text-sm text-teal-700 mt-2 inline-block hover:text-teal-800">View all →</a>
 		</div>
-		<div class="bg-white rounded-2xl border border-gray-100 p-5">
-			<Bell size={24} class="text-orange-500 mb-2" />
-			<div class="text-3xl font-bold text-gray-800">{data.notificationCount}</div>
-			<div class="text-gray-500 text-sm">Notifications</div>
+		<div class="bg-white rounded-3xl border border-slate-100 p-6 sm:p-5 min-h-52 shadow-sm">
+			<Bell size={24} class="text-orange-500 mb-4" />
+			<div class="text-4xl font-bold text-slate-800">{data.notificationCount}</div>
+			<div class="text-slate-500 text-base">Notifications</div>
 		</div>
 	</div>
 
