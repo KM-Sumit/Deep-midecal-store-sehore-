@@ -19,7 +19,7 @@
 	<aside class="hidden md:flex flex-col w-56 bg-white border-r border-gray-100 py-6 px-3 fixed h-full z-20">
 		<a href="/" class="flex items-center gap-2 px-3 mb-8">
 			<div class="w-7 h-7 bg-purple-600 rounded-lg flex items-center justify-center text-white text-xs font-bold">EM</div>
-			<span class="font-bold text-purple-700 text-sm">E-Medical</span>
+			<span class="font-bold text-purple-700 text-sm">Deep Medical Store</span>
 		</a>
 		<nav class="flex-1 space-y-1">
 			{#each navItems as item}
@@ -42,7 +42,7 @@
 	<div class="flex-1 md:ml-56 pb-20 md:pb-0">
 		<!-- Mobile top bar -->
 		<div class="md:hidden sticky top-0 z-20 bg-white border-b border-gray-100 px-4 py-3 flex items-center justify-between">
-			<a href="/" class="font-bold text-purple-700">E-Medical Sehore</a>
+			<a href="/" class="font-bold text-purple-700">Deep Medical Store Sehore</a>
 			<a href="/auth/logout" aria-label="Log out of your account" class="inline-flex min-h-10 items-center rounded-lg px-3 text-sm font-semibold text-red-500">Logout</a>
 		</div>
 		{@render children()}

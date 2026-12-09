@@ -7,7 +7,7 @@
 </script>
 
 <svelte:head>
-	<title>Sign in with the right account – E-Medical Sehore</title>
+	<title>Sign in with the right account – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <main class="min-h-[70vh] bg-violet-50 flex items-center justify-center p-6">

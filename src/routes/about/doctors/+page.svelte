@@ -1,5 +1,5 @@
 <svelte:head>
-	<title>Doctor Referral Network - E-Medical Sehore</title>
+	<title>Doctor Referral Network - Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="max-w-4xl mx-auto px-4 py-12">
@@ -11,7 +11,7 @@
 	<div class="bg-white rounded-3xl border border-gray-100 p-8 shadow-sm mb-8 space-y-6 text-gray-700 leading-relaxed">
 		<h2 class="text-xl font-bold text-purple-800">How the Doctor Program Works</h2>
 		<p>
-			Registered and verified doctors in Sehore receive a specialized QR code and referral link for their clinic. When patients scan this QR code, they are directed to the E-Medical Sehore platform to order genuine medicines prescribed by their doctor.
+			Registered and verified doctors in Sehore receive a specialized QR code and referral link for their clinic. When patients scan this QR code, they are directed to the Deep Medical Store Sehore platform to order genuine medicines prescribed by their doctor.
 		</p>
 
 		<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">

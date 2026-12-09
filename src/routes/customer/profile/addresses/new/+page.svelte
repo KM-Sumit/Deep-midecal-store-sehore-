@@ -8,7 +8,7 @@
 </script>
 
 <svelte:head>
-	<title>Add Address - E-Medical Sehore</title>
+	<title>Add Address - Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="address-page p-4 sm:p-6 max-w-xl mx-auto">

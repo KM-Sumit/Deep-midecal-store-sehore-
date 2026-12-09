@@ -12,7 +12,7 @@
 		if (!customer?.phone) return '';
 		const digits = customer.phone.replace(/\D/g, '');
 		const whatsappNumber = digits.length === 10 ? `91${digits}` : digits;
-		const message = `Hello ${customer.fullName}, your E-Medical order ${order.orderNumber} is ${order.status.replace(/_/g, ' ').toLowerCase()}. Your order token is ${order.pickupToken}.`;
+		const message = `Hello ${customer.fullName}, your Deep Medical Store order ${order.orderNumber} is ${order.status.replace(/_/g, ' ').toLowerCase()}. Your order token is ${order.pickupToken}.`;
 		return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 	});
 	async function copyValue(value: string, type: 'token' | 'phone') {
@@ -217,7 +217,7 @@
 				<p class="mb-3 text-xs text-gray-500">This delivers an in-app notification. The WhatsApp button above opens a draft; you must review and send it yourself.</p>
 				<form method="post" action="?/sendReminder" use:enhance class="space-y-3">
 					<label class="block text-xs font-semibold text-gray-600" for="customerReminder">Message to customer</label>
-					<textarea id="customerReminder" name="message" rows="4" maxlength="500" required class="w-full rounded-xl border border-gray-200 p-3 text-sm">Hope your week starts with energy! Please check your medicine supply and follow the directions from your doctor or pharmacist. Contact E-Medical Sehore if you need help.</textarea>
+					<textarea id="customerReminder" name="message" rows="4" maxlength="500" required class="w-full rounded-xl border border-gray-200 p-3 text-sm">Hope your week starts with energy! Please check your medicine supply and follow the directions from your doctor or pharmacist. Contact Deep Medical Store Sehore if you need help.</textarea>
 					<button type="submit" class="w-full rounded-xl bg-purple-600 py-2.5 text-sm font-semibold text-white hover:bg-purple-700">Send in-app reminder</button>
 				</form>
 			</div>

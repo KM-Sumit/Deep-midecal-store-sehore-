@@ -9,7 +9,7 @@
 </script>
 
 <svelte:head>
-	<title>Create Account – E-Medical Sehore</title>
+	<title>Create Account – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="min-h-screen bg-gradient-to-br from-teal-50 via-slate-50 to-emerald-50 flex items-center justify-center p-4">
@@ -20,7 +20,7 @@
 					<Pill size={22} class="text-white" />
 				</div>
 				<div class="text-left">
-					<div class="font-bold text-purple-700 leading-none">E-Medical</div>
+					<div class="font-bold text-purple-700 leading-none">Deep Medical Store</div>
 					<div class="text-xs text-gray-500 leading-none">Sehore</div>
 				</div>
 			</a>

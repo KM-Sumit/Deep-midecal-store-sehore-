@@ -28,7 +28,7 @@
 	<!-- Desktop Sidebar -->
 	<aside class="hidden md:flex flex-col w-60 bg-white border-r border-gray-100 py-5 px-3 fixed h-full z-20">
 		<div class="px-3 mb-8">
-			<div class="font-bold text-purple-700 text-lg leading-none">E-Medical</div>
+			<div class="font-bold text-purple-700 text-lg leading-none">Deep Medical Store</div>
 			<div class="text-xs text-gray-400">Admin Dashboard</div>
 		</div>
 		<nav class="flex-1 space-y-0.5 overflow-y-auto">
@@ -50,7 +50,7 @@
 
 	<!-- Mobile header -->
 	<div class="md:hidden fixed top-0 left-0 right-0 z-40 h-16 bg-white border-b border-gray-100 px-4 py-2 flex items-center justify-between">
-		<a href="/admin/dashboard" class="font-bold text-purple-700">E-Medical · Admin</a>
+		<a href="/admin/dashboard" class="font-bold text-purple-700">Deep Medical Store · Admin</a>
 		<div class="flex items-center gap-3">
 			<a href="/admin/notifications" aria-label="Notifications" class="relative inline-flex min-h-10 min-w-10 items-center justify-center p-2 text-gray-500"><Bell size={20} />{#if data.unreadNotifications > 0}<span class="absolute -right-1 -top-1 h-4 min-w-4 rounded-full bg-red-500 px-1 text-center text-[10px] leading-4 text-white">{data.unreadNotifications > 9 ? '9+' : data.unreadNotifications}</span>{/if}</a>
 			<button aria-label={sidebarOpen ? 'Close menu' : 'Open menu'} aria-expanded={sidebarOpen} onclick={() => sidebarOpen = !sidebarOpen} class="inline-flex min-h-10 min-w-10 items-center justify-center rounded-lg p-2.5 text-gray-600 hover:bg-gray-100">
@@ -64,7 +64,7 @@
 		<button type="button" aria-label="Close navigation menu" class="md:hidden fixed inset-0 z-30 cursor-default border-0 bg-black/40" onclick={() => sidebarOpen = false}></button>
 		<aside class="md:hidden fixed left-0 top-0 h-full w-72 max-w-[85vw] bg-white z-40 py-5 px-3 flex flex-col shadow-xl">
 			<div class="px-3 mb-6">
-				<div class="font-bold text-purple-700 text-lg">E-Medical Admin</div>
+				<div class="font-bold text-purple-700 text-lg">Deep Medical Store Admin</div>
 			</div>
 			<nav class="flex-1 space-y-0.5 overflow-y-auto">
 				{#each navItems as item}

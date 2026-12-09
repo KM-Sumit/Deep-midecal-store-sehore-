@@ -5,7 +5,7 @@
 	let { data, form }: { data: PageData; form: ActionData } = $props();
 </script>
 
-<svelte:head><title>Choose a new password – E-Medical Sehore</title></svelte:head>
+<svelte:head><title>Choose a new password – Deep Medical Store Sehore</title></svelte:head>
 <main class="flex min-h-screen items-center justify-center bg-gradient-to-br from-teal-50 to-emerald-50 p-4">
 	<section class="w-full max-w-md rounded-2xl border border-gray-100 bg-white p-8 shadow-sm">
 		<div class="mb-6 text-center"><div class="mx-auto mb-3 grid h-11 w-11 place-items-center rounded-xl bg-purple-600 text-white"><Pill size={22}/></div><h1 class="text-2xl font-bold text-gray-900">Choose a new password</h1><p class="mt-1 text-sm text-gray-500">The reset link expires after 30 minutes and works once.</p></div>

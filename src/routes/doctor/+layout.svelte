@@ -15,7 +15,7 @@
 		<div class="px-3 mb-8 flex items-center gap-2">
 			<Stethoscope size={20} class="text-blue-600" />
 			<div>
-				<div class="font-bold text-blue-700 text-sm">E-Medical</div>
+				<div class="font-bold text-blue-700 text-sm">Deep Medical Store</div>
 				<div class="text-xs text-gray-400">Doctor Portal</div>
 			</div>
 		</div>

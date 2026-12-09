@@ -1,16 +1,22 @@
 {
-  "name": "E-Medical Sehore",
-  "short_name": "E-Medical",
-  "description": "Your trusted digital pharmacy in Sehore, MP. Genuine medicines, fast delivery, expert pharmacists.",
+  "name": "Deep Medical Store Sehore",
+  "short_name": "Deep Medical",
+  "description": "Genuine medicines and pharmacy care in Sehore, Madhya Pradesh.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f5f9f8",
   "theme_color": "#115e59",
   "icons": [
     {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any"
     }
   ]

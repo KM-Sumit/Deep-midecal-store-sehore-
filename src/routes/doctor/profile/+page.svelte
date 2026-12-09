@@ -9,7 +9,7 @@
 </script>
 
 <svelte:head>
-	<title>Doctor Profile - E-Medical Sehore</title>
+	<title>Doctor Profile - Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="max-w-2xl p-4 sm:p-6">

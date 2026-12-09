@@ -32,7 +32,7 @@
 </script>
 
 <svelte:head>
-	<title>Admin Dashboard – E-Medical Sehore</title>
+	<title>Admin Dashboard – Deep Medical Store Sehore</title>
 </svelte:head>
 
 

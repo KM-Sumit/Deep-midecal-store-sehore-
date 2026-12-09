@@ -84,7 +84,7 @@
 </script>
 
 <svelte:head>
-	<title>My Slips – E-Medical Sehore</title>
+	<title>My Slips – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="slips-page">

@@ -7,7 +7,7 @@
 </script>
 
 <svelte:head>
-	<title>Forgot Password - E-Medical Sehore</title>
+	<title>Forgot Password - Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="min-h-screen bg-gradient-to-br from-teal-50 to-emerald-50 flex items-center justify-center p-4">
@@ -17,7 +17,7 @@
 				<div class="w-10 h-10 bg-purple-600 rounded-xl flex items-center justify-center">
 					<Pill size={22} class="text-white" />
 				</div>
-				<span class="font-bold text-purple-700 text-lg">E-Medical Sehore</span>
+				<span class="font-bold text-purple-700 text-lg">Deep Medical Store Sehore</span>
 			</a>
 			<h1 class="text-2xl font-bold text-gray-800 mt-6 mb-1">Reset Password</h1>
 			<p class="text-gray-500 text-sm">Secure account recovery</p>

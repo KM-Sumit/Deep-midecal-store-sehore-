@@ -31,7 +31,7 @@
 </script>
 
 <svelte:head>
-	<title>Order {order.orderNumber} – E-Medical Sehore</title>
+	<title>Order {order.orderNumber} – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="p-6 max-w-3xl mx-auto">

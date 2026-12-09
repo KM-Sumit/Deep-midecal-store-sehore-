@@ -21,7 +21,7 @@
 </script>
 
 <svelte:head>
-	<title>Doctor Dashboard – E-Medical Sehore</title>
+	<title>Doctor Dashboard – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="p-6 max-w-5xl">
@@ -65,7 +65,7 @@
 		<!-- QR Code -->
 		<div class="bg-white rounded-2xl border border-gray-100 p-6">
 			<h2 class="font-bold text-gray-800 mb-1 flex items-center gap-2"><QrCode size={20} class="text-blue-600" /> Your Referral QR Code</h2>
-			<p class="text-xs text-gray-500 mb-4">Share this QR code with your patients to refer them to E-Medical Sehore. Each scan is tracked for analytics.</p>
+			<p class="text-xs text-gray-500 mb-4">Share this QR code with your patients to refer them to Deep Medical Store Sehore. Each scan is tracked for analytics.</p>
 
 			<div class="flex justify-center mb-4">
 				<div class="p-3 bg-white border-2 border-purple-200 rounded-2xl">

@@ -15,7 +15,7 @@
 </script>
 
 <svelte:head>
-	<title>Dashboard – E-Medical Sehore</title>
+	<title>Dashboard – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="p-6 max-w-5xl mx-auto">

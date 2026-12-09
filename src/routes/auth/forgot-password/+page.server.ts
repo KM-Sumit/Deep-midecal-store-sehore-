@@ -51,7 +51,7 @@ export const actions: Actions = {
 			body: JSON.stringify({
 				from: EMAIL_FROM,
 				to: [user.email],
-				subject: 'Reset your E-Medical Sehore password',
+				subject: 'Reset your Deep Medical Store Sehore password',
 				text: `Use this link within 30 minutes to reset your password: ${resetUrl.toString()}\nIf you did not request a reset, ignore this email.`
 			})
 		});

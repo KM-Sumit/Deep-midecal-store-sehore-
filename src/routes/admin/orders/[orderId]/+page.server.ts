@@ -110,7 +110,7 @@ export const actions: Actions = {
 		const [order] = await db.select({ id: orders.id, customerId: orders.customerId, orderNumber: orders.orderNumber }).from(orders).where(eq(orders.id, params.orderId)).limit(1);
 		if (!order) return fail(404, { error: 'Order not found.' });
 		await db.transaction(async (tx) => {
-			await tx.insert(notifications).values({ userId: order.customerId, title: 'A note from E-Medical Sehore', message, type: 'SYSTEM', link: `/customer/orders/${order.id}` });
+			await tx.insert(notifications).values({ userId: order.customerId, title: 'A note from Deep Medical Store Sehore', message, type: 'SYSTEM', link: `/customer/orders/${order.id}` });
 			await tx.insert(auditLogs).values({ actorId: locals.user!.id, actorRole: locals.user!.role, action: 'CUSTOMER_REMINDER_SENT', entityType: 'ORDER', entityId: order.id, details: { orderNumber: order.orderNumber, channel: 'IN_APP' } });
 		});
 		return { success: true, reminderSent: true };

@@ -7,7 +7,7 @@
 </script>
 
 <svelte:head>
-	<title>Referred by {doctor.clinicName} – E-Medical Sehore</title>
+	<title>Referred by {doctor.clinicName} – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-4">
@@ -22,7 +22,7 @@
 			<p class="text-gray-500 text-sm mb-4">{doctor.specialization}</p>
 
 			<div class="bg-blue-50 border border-blue-100 rounded-xl p-4 mb-6 text-sm text-blue-700">
-				Your doctor shared this E-Medical link with you. Browse medicines, then choose home delivery or store pickup at checkout.
+				Your doctor shared this Deep Medical Store link with you. Browse medicines, then choose home delivery or store pickup at checkout.
 			</div>
 
 			<div class="space-y-3">
@@ -35,9 +35,9 @@
 			</div>
 		</div>
 
-		<!-- E-Medical Branding -->
+		<!-- Deep Medical Store Branding -->
 		<div class="bg-white rounded-2xl p-5 text-center">
-			<div class="font-bold text-purple-700 text-lg mb-1">E-Medical Sehore</div>
+			<div class="font-bold text-purple-700 text-lg mb-1">Deep Medical Store Sehore</div>
 			<p class="text-xs text-gray-500">India's trusted digital pharmacy platform</p>
 			<div class="flex items-center justify-center gap-4 mt-3 text-xs text-gray-400">
 				<span>✓ Genuine Medicines</span>

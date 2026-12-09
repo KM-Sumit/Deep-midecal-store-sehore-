@@ -53,7 +53,7 @@
 </script>
 
 <svelte:head>
-	<title>Cart – E-Medical Sehore</title>
+	<title>Cart – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="cart-page">

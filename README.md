@@ -1,4 +1,4 @@
-# 🏥 E-Medical Sehore (ई-मेडिकल सीहोर)
+# 🏥 Deep Medical Store Sehore (ई-मेडिकल सीहोर)
 ### Production-Ready Digital Pharmacy & Doctor Connect Platform
 
 A complete, full-stack digital pharmacy and healthcare platform built specifically for Indian regional pharmacies and clinics. Connects **Patients/Customers**, **Registered Doctors/Clinics**, **Pharmacists**, and **Store Administrators**.

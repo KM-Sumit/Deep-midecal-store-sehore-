@@ -157,13 +157,13 @@
 </script>
 
 <svelte:head>
-	<title>E-Medical Sehore — Your neighbourhood online pharmacy</title>
+	<title>Deep Medical Store Sehore — Your neighbourhood online pharmacy</title>
 	<meta name="description" content="Order genuine medicines and healthcare essentials online in Sehore. Browse our pharmacy or upload a prescription for support." />
 	<meta name="theme-color" content="#f5f9f8" />
 </svelte:head>
 
 <main class="storefront">
-	<h1 class="sr-only">E-Medical Sehore — online pharmacy and doctor connect in Sehore</h1>
+	<h1 class="sr-only">Deep Medical Store Sehore — online pharmacy and doctor connect in Sehore</h1>
 	<section class="welcome-strip"><div class="welcome-inner"><span class="open-dot"></span><span>Serving Sehore & nearby areas</span><span class="strip-separator">·</span><span>Care that comes to you</span><a href="/customer/prescriptions">Upload a slip <ArrowRight size={14} /></a></div></section>
 
 	<section class="search-wrap" aria-label="Search medicines">

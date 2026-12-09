@@ -48,7 +48,7 @@
 	));
 	const loyaltyDiscount = $derived(maxCoinsCanRedeem * coinValueRupees);
 	const grandTotal = $derived(Math.max(0, subtotal + deliveryFee - loyaltyDiscount));
-	const upiPaymentUri = $derived(`upi://pay?pa=${encodeURIComponent(data.upiVpa)}&pn=${encodeURIComponent(data.upiPayeeName)}&am=${encodeURIComponent(grandTotal.toFixed(2))}&cu=INR&tn=${encodeURIComponent('E-Medical order payment')}`);
+	const upiPaymentUri = $derived(`upi://pay?pa=${encodeURIComponent(data.upiVpa)}&pn=${encodeURIComponent(data.upiPayeeName)}&am=${encodeURIComponent(grandTotal.toFixed(2))}&cu=INR&tn=${encodeURIComponent('Deep Medical Store order payment')}`);
 	$effect(() => {
 		const uri = upiPaymentUri;
 		if (!loaded || paymentMethod !== 'UPI_QR' || !uri) { checkoutQrDataUrl = ''; return; }
@@ -99,7 +99,7 @@
 </script>
 
 <svelte:head>
-	<title>Checkout – E-Medical Sehore</title>
+	<title>Checkout – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="checkout-page">
@@ -252,7 +252,7 @@
 							{#if paymentProofSelected}<p class="proof-selected">Screenshot attached. It will be sent to the pharmacy with your order.</p>{/if}
 							{#if checkoutQrDataUrl}
 								<div class="checkout-upi">
-									<img src={checkoutQrDataUrl} alt="Scan to pay E-Medical Sehore by UPI" width="180" height="180" />
+									<img src={checkoutQrDataUrl} alt="Scan to pay Deep Medical Store Sehore by UPI" width="180" height="180" />
 									<div><strong>Pay ₹{grandTotal.toFixed(2)} to {data.upiPayeeName}</strong><p>UPI ID: {data.upiVpa}</p><a href={upiPaymentUri}>Open UPI app</a></div>
 								</div>
 							{/if}

@@ -175,7 +175,7 @@ export function buildOrderInvoicePdf(invoice: OrderInvoice): Uint8Array {
 		text(`Verified slip: ${truncate(safeText(invoice.prescriptionFilename), 62)}`, 48, 152, 8, false, MUTED);
 	}
 	stroke(48, 90, PAGE_WIDTH - 48, 90);
-	text('Thank you for choosing E-Medical Sehore. This is a computer-generated invoice.', 48, 72, 8, false, MUTED);
+	text('Thank you for choosing Deep Medical Store Sehore. This is a computer-generated invoice.', 48, 72, 8, false, MUTED);
 	text('Page 1 of 1', 500, 72, 8, false, MUTED);
 
 	const contentLength = ENCODER.encode(content).length;

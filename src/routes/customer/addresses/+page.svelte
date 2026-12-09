@@ -6,7 +6,7 @@
 </script>
 
 <svelte:head>
-	<title>My Addresses – E-Medical Sehore</title>
+	<title>My Addresses – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="p-4 sm:p-6 max-w-4xl mx-auto">

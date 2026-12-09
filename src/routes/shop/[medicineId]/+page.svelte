@@ -41,7 +41,7 @@
 </script>
 
 <svelte:head>
-	<title>{med.name} – E-Medical Sehore</title>
+	<title>{med.name} – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="max-w-6xl mx-auto px-4 py-8">

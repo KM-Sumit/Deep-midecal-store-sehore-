@@ -5,7 +5,7 @@
 	let { data, form }: { data: PageData; form: ActionData } = $props();
 </script>
 
-<svelte:head><title>Age eligibility – E-Medical Sehore</title></svelte:head>
+<svelte:head><title>Age eligibility – Deep Medical Store Sehore</title></svelte:head>
 
 <main class="mx-auto max-w-xl p-5 sm:p-8">
 	<section class="rounded-2xl border border-gray-100 bg-white p-6 shadow-sm">

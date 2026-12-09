@@ -16,7 +16,7 @@
 </script>
 
 <svelte:head>
-	<title>My Wallet – E-Medical Sehore</title>
+	<title>My Wallet – Deep Medical Store Sehore</title>
 </svelte:head>
 
 <div class="p-6 max-w-3xl mx-auto">

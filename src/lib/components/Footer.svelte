@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { Lock, Mail, MapPin, Phone, Pill } from 'lucide-svelte';
+	import { Lock, Mail, MapPin, Phone } from 'lucide-svelte';
 </script>
 
 <footer class="bg-surface text-ink-soft pt-10 pb-8 md:pt-12 md:pb-6 border-t border-line">
@@ -7,14 +7,7 @@
 		<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-8">
 			<!-- Brand -->
 			<div class="col-span-1 md:col-span-1">
-				<div class="flex items-center gap-2 mb-4">
-					<div class="w-8 h-8 bg-brand-deep rounded-lg flex items-center justify-center">
-						<Pill size={18} class="text-brand-ink" />
-					</div>
-					<div>
-						<span class="font-bold text-brand-ink text-sm leading-none">E-Medical Sehore</span>
-					</div>
-				</div>
+				<img class="mb-4 h-auto w-44 max-w-full" src="/deep-medical-store-sehore.png" alt="Deep Medical Store Sehore" />
 				<p class="text-sm text-ink-soft leading-relaxed mb-4">
 					Your trusted digital pharmacy in Sehore, MP. Genuine medicines, fast delivery, expert pharmacists.
 				</p>
@@ -58,7 +51,7 @@
 			<div>
 				<h4 class="text-brand-ink font-semibold mb-4">Legal</h4>
 				<ul class="space-y-1 text-sm">
-					{#each [['/privacy', 'Privacy Policy'], ['/terms', 'Terms of Service'], ['/refund', 'Refund Policy'], ['/about', 'About Us']] as [href, label]}
+					{#each [['/privacy', 'Privacy Policy'], ['/account-deletion', 'Account Deletion'], ['/terms', 'Terms of Service'], ['/refund', 'Refund Policy'], ['/about', 'About Us']] as [href, label]}
 						<li><a href={href} class="inline-flex min-h-11 items-center hover:text-brand transition-colors">{label}</a></li>
 					{/each}
 				</ul>
@@ -72,7 +65,7 @@
 		</div>
 
 		<div class="border-t border-line pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-ink-faint">
-			<div>© {new Date().getFullYear()} E-Medical Sehore. All rights reserved.</div>
+			<div>© {new Date().getFullYear()} Deep Medical Store Sehore. All rights reserved.</div>
 			<div class="flex items-center gap-4">
 				<span class="flex items-center gap-1"><Lock size={14} aria-hidden="true" /> Secured by Razorpay</span>
 				<span>|</span>
